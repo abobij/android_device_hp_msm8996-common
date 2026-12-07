@@ -1,0 +1,35 @@
+/*
+ * Copyright (C) 2026 The LineageOS Project
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+android_app {
+    name: "HpParts",
+
+    defaults: ["SettingsLibDefaults"],
+
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+
+    static_libs: [
+        "androidx.appcompat_appcompat",
+        "androidx.preference_preference",
+    ],
+
+    required: [
+        "privapp_whitelist_org.hp.parts",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_org.hp.parts",
+    sub_dir: "permissions",
+    src: "privapp_whitelist_org.hp.parts.xml",
+    filename_from_src: true,
+}

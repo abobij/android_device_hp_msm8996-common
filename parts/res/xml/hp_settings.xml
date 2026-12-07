@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:key="hp_category_haptics"
+        android:title="@string/hp_category_haptics">
+
+        <ListPreference
+            android:defaultValue="square"
+            android:entries="@array/vibrator_wave_shape_entries"
+            android:entryValues="@array/vibrator_wave_shape_values"
+            android:key="vibrator_wave_shape"
+            android:title="@string/vibrator_wave_shape_title" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="hp_category_display"
+        android:title="@string/hp_category_display">
+
+        <ListPreference
+            android:defaultValue="1440p"
+            android:entries="@array/display_resolution_entries"
+            android:entryValues="@array/display_resolution_values"
+            android:key="display_resolution"
+            android:title="@string/display_resolution_title" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hp_settings_title">HP settings</string>
+    <string name="hp_settings_summary">Haptics and device-specific options</string>
+
+    <string name="hp_category_haptics">Haptics</string>
+    <string name="vibrator_wave_shape_title">Vibration feel</string>
+    <string name="vibrator_wave_shape_summary_square">Crisp (square wave)</string>
+    <string name="vibrator_wave_shape_summary_sine">Soft (sine wave)</string>
+    <string-array name="vibrator_wave_shape_entries">
+        <item>Crisp (square wave)</item>
+        <item>Soft (sine wave)</item>
+    </string-array>
+    <string-array name="vibrator_wave_shape_values" translatable="false">
+        <item>square</item>
+        <item>sine</item>
+    </string-array>
+
+    <string name="hp_category_display">Display</string>
+    <string name="display_resolution_title">Display resolution</string>
+    <string name="display_resolution_1440p">WQHD (1440 \u00d7 2560)</string>
+    <string name="display_resolution_1080p">FHD (1080 \u00d7 1920)</string>
+    <string-array name="display_resolution_entries">
+        <item>WQHD (1440 \u00d7 2560)</item>
+        <item>FHD (1080 \u00d7 1920)</item>
+    </string-array>
+    <string-array name="display_resolution_values" translatable="false">
+        <item>1440p</item>
+        <item>1080p</item>
+    </string-array>
+</resources>

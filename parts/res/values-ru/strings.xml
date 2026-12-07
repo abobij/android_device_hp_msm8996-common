@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hp_settings_title">Настройки HP</string>
+    <string name="hp_settings_summary">Вибрация и параметры устройства</string>
+
+    <string name="hp_category_haptics">Вибрация</string>
+    <string name="vibrator_wave_shape_title">Характер вибрации</string>
+    <string name="vibrator_wave_shape_summary_square">Жёсткая (square)</string>
+    <string name="vibrator_wave_shape_summary_sine">Мягкая (sine)</string>
+    <string-array name="vibrator_wave_shape_entries">
+        <item>Жёсткая (square)</item>
+        <item>Мягкая (sine)</item>
+    </string-array>
+
+    <string name="hp_category_display">Экран</string>
+    <string name="display_resolution_title">Разрешение экрана</string>
+    <string name="display_resolution_1440p">WQHD (1440 \u00d7 2560)</string>
+    <string name="display_resolution_1080p">FHD (1080 \u00d7 1920)</string>
+    <string-array name="display_resolution_entries">
+        <item>WQHD (1440 \u00d7 2560)</item>
+        <item>FHD (1080 \u00d7 1920)</item>
+    </string-array>
+</resources>
