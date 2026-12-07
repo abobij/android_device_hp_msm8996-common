@@ -1,0 +1,4 @@
+# CAF Venus encoder and decoder create an initially empty poll wakeup fd.
+eventfd2: arg0 == 0 && arg1 == 0
+# Bionic select() waits for input on the OMX message pipe.
+pselect6: arg2 == 0 && arg3 == 0 && arg5 == 0

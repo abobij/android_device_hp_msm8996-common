@@ -1,0 +1,12 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+on early-init && property:ro.bootmode=charger
+    write /dev/kmsg "<6>hp-charger: reached second-stage init in charger mode"
+
+service charger /system/bin/charger
+    class charger
+    group root graphics
