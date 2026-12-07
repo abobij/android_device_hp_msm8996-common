@@ -1,0 +1,5 @@
+wc_transport.                    u:object_r:vendor_bluetooth_prop:s0
+persist.net.doxlat               u:object_r:vendor_xlat_prop:s0
+sys.listeners.registered         u:object_r:vendor_tee_listener_prop:s0
+sys.keymaster.loaded             u:object_r:vendor_tee_listener_prop:s0
+persist.camera.debug.logfile     u:object_r:camera_prop:s0

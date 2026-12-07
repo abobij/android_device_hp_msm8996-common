@@ -1,0 +1,7 @@
+allow hal_bluetooth_default bluetooth_data_file:dir search;
+allow hal_bluetooth_default bluetooth_data_file:file rw_file_perms;
+allow hal_bluetooth_default persist_bluetooth_file:dir search;
+allow hal_bluetooth_default persist_bluetooth_file:file r_file_perms;
+allow hal_bluetooth_default vendor_bt_data_file:dir search;
+allow hal_bluetooth_default vendor_bt_data_file:file rw_file_perms;
+set_prop(hal_bluetooth_default, vendor_bluetooth_prop)

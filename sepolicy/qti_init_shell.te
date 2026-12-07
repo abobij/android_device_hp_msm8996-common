@@ -1,0 +1,9 @@
+allow qti_init_shell vendor_bt_data_file:dir rw_dir_perms;
+allow qti_init_shell vendor_bt_data_file:file create_file_perms;
+allow qti_init_shell vendor_radio_data_file:dir rw_dir_perms;
+allow qti_init_shell vendor_radio_data_file:file create_file_perms;
+allow qti_init_shell sysfs_bcl:file rw_file_perms;
+allow qti_init_shell sysfs_devices_system_cpu:file setattr;
+allow qti_init_shell proc_sched_boost:file { rw_file_perms setattr };
+set_prop(qti_init_shell, radio_prop)
+dontaudit qti_init_shell self:capability dac_override;

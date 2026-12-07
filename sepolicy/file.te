@@ -1,0 +1,5 @@
+type sysfs_fpc, fs_type, sysfs_type;
+type sysfs_slpi_restart, fs_type, sysfs_type;
+type sysfs_bcl, fs_type, sysfs_type;
+type proc_sched_boost, fs_type, proc_type;
+type fpc_data_file, file_type, data_file_type, core_data_file_type;

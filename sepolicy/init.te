@@ -1,0 +1,1 @@
+allow init sysfs_slpi_restart:file w_file_perms;
