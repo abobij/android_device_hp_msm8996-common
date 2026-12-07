@@ -1,0 +1,14 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Populate Conscrypt's SPKI pubkey blacklist with the eight compromised
+# eMudhra intermediate CAs (disclosed October 2026) so Android TLS clients
+# reject both emSign and AAA Certificate Services cross-signed chains.
+on post-fs-data
+    mkdir /data/misc/keychain 0771 system system
+    write /data/misc/keychain/pubkey_blacklist.txt b1a1d1dd01491b94c2a71e60033f6d5fe9d72fdf,61d55d09fba074c672c09461b89dddd079ee4abf,63eeebbaed8e3592d2c87d40eb320edf75ea6494,3145de03c55164ac86342b924f45862b5f645969,c680d2f20aa19fc39379296fa5010dc39f8d0709,ea337b1e0176d3e21e1296fb988239371312536b,385698c49f182af28d29231fabb11f76bf32675c,21ba2f50e6811f19f00918e31e449c50683bee2e
+    chown system system /data/misc/keychain/pubkey_blacklist.txt
+    chmod 0644 /data/misc/keychain/pubkey_blacklist.txt
