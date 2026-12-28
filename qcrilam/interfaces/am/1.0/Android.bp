@@ -1,0 +1,13 @@
+hidl_interface {
+    name: "vendor.qti.hardware.radio.am@1.0",
+    root: "vendor.qti.hardware.radio",
+    srcs: [
+        "types.hal",
+        "IQcRilAudio.hal",
+        "IQcRilAudioCallback.hal",
+    ],
+    interfaces: [
+        "android.hidl.base@1.0",
+    ],
+    gen_java: false,
+}

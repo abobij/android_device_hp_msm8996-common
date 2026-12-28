@@ -1,0 +1,10 @@
+type qcrilam, domain, coredomain;
+type qcrilam_exec, system_file_type, exec_type, file_type;
+
+init_daemon_domain(qcrilam)
+
+hal_client_domain(qcrilam, hal_telephony)
+
+binder_use(qcrilam)
+binder_call(qcrilam, audioserver)
+allow qcrilam audioserver_service:service_manager find;

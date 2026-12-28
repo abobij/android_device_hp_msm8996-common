@@ -1,0 +1,24 @@
+/*
+ * Copyright (C) 2026 The LineageOS Project
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+cc_binary {
+    name: "qcrilam",
+    init_rc: ["qcrilam.rc"],
+    srcs: ["qcrilam.cpp"],
+    shared_libs: [
+        "libaudioclient",
+        "libbase",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+        "vendor.qti.hardware.radio.am@1.0",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wextra",
+    ],
+}

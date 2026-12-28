@@ -1,0 +1,7 @@
+package vendor.qti.hardware.radio.am@1.0;
+
+enum AudioError : int32_t {
+    AUDIO_STATUS_OK = 0,
+    AUDIO_GENERIC_FAILURE = 1,
+    AUDIO_STATUS_SERVER_DIED = 2,
+};

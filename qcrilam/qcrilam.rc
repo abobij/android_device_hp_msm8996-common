@@ -1,0 +1,4 @@
+service qcrilam /system/bin/qcrilam
+    class main
+    user radio
+    group audio radio

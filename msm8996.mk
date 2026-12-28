@@ -113,6 +113,7 @@ PRODUCT_PACKAGES += \
 
 # RIL
 PRODUCT_PACKAGES += \
+    qcrilam \
     rild \
     librmnetctl \
     rfs_msm_mpss_symlinks

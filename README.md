@@ -17,3 +17,4 @@ Shared LineageOS 17.1 device configuration for HP Butler MSM8996 devices:
 
 - **Computershik73** — `falkon` hardware testing and EliteStereo speaker routing
 - **DeadlyKPSS** — EliteStereo speaker routing
+- **ReAct17e** — voice-call audio diagnosis and initial call-audio fix (`Earpiece` policy, ACDB routing, and `IQcRilAudio` bridge)

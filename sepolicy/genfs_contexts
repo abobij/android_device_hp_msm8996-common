@@ -1,3 +1,4 @@
+genfscon sysfs /devices/soc0 u:object_r:sysfs_socinfo:s0
 genfscon sysfs /devices/soc/soc:fpc1020 u:object_r:sysfs_fpc:s0
 genfscon sysfs /devices/soc/1c00000.qcom,ssc/subsys4/restart_level u:object_r:sysfs_slpi_restart:s0
 genfscon sysfs /devices/virtual/timed_output/vibrator/vtg_level u:object_r:sysfs_vibrator:s0

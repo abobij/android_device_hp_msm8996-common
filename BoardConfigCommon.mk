@@ -79,6 +79,7 @@ TARGET_RECOVERY_FSTAB := $(COMMON_PATH)/rootdir/recovery.fstab
 # SELinux
 include device/qcom/sepolicy-legacy-um/sepolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy
+BOARD_PLAT_PRIVATE_SEPOLICY_DIR += $(COMMON_PATH)/sepolicy_private
 
 # Wi-Fi
 BOARD_WLAN_DEVICE := qcwcn
