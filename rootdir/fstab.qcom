@@ -3,3 +3,4 @@
 /dev/block/platform/soc/7464900.sdhci/by-name/cache     /cache   ext4  nosuid,nodev                          wait,check,nofail
 /dev/block/platform/soc/7464900.sdhci/by-name/userdata  /data    ext4  nosuid,nodev,noauto_da_alloc,discard  wait,check,latemount,fileencryption=aes-256-xts:aes-256-cts
 /devices/soc/74a4900.sdhci/mmc_host*                    auto     auto  defaults                              voldmanaged=sdcard1:auto
+/dev/block/zram0                                        none     swap  defaults                              zramsize=2147483648,max_comp_streams=4
