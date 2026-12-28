@@ -1,14 +1,14 @@
 # All unpinned files below are extracted from HP Pro x3 Android 8.1.0 (Butler 8.1.0).
 # Files from Android 7.1.2 or with device-required binary fixups are pinned with SHA1.
 
-# Audio (shared 7.1.2 configuration; libacdbloader falls back to MTP/ for FALCON/RAPTOR)
-etc/acdbdata/QRD/QRD_Bluetooth_cal.acdb:etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb|dabef3834951f69ea3ec8b7438a977dd257ea2d1
-etc/acdbdata/QRD/QRD_General_cal.acdb:etc/acdbdata/MTP/MTP_General_cal.acdb|bbb9b3a785ca319880dd1c3839b3dfa89464408d
+# Audio (shared 7.1.2 configuration; ReAct17e-tuned ACDBs under MTP/ for FALCON/RAPTOR)
+etc/acdbdata/QRD/QRD_Bluetooth_cal.acdb:etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb|ca2701ad4a8b4b7266e413454002684569a9bc33
+etc/acdbdata/QRD/QRD_General_cal.acdb:etc/acdbdata/MTP/MTP_General_cal.acdb|b5ebc2488bd8ebca075e828db39f7d629173e359
 etc/acdbdata/QRD/QRD_Global_cal.acdb:etc/acdbdata/MTP/MTP_Global_cal.acdb|92dc0378a6b69fe6ae2b1b9fc99416f86098181c
-etc/acdbdata/QRD/QRD_Handset_cal.acdb:etc/acdbdata/MTP/MTP_Handset_cal.acdb|69964a154e074cad4d778f1afb95c218ad351c6c
-etc/acdbdata/QRD/QRD_Hdmi_cal.acdb:etc/acdbdata/MTP/MTP_Hdmi_cal.acdb|cf5c41f6bb5fb7a46b4f83c5ea2925d00556916b
-etc/acdbdata/QRD/QRD_Headset_cal.acdb:etc/acdbdata/MTP/MTP_Headset_cal.acdb|1ccb06f92d9968877799de46d461213db4d62101
-etc/acdbdata/QRD/QRD_Speaker_cal.acdb:etc/acdbdata/MTP/MTP_Speaker_cal.acdb|c0cc6b85ec6c172f76ae46e88da36f5e30450710
+etc/acdbdata/QRD/QRD_Handset_cal.acdb:etc/acdbdata/MTP/MTP_Handset_cal.acdb|eed2950b325dc1ec53d865817f59cc3e755e5c47
+etc/acdbdata/QRD/QRD_Hdmi_cal.acdb:etc/acdbdata/MTP/MTP_Hdmi_cal.acdb|32db2dfb400d6152bf6fffc4d43fef7175e688db
+etc/acdbdata/QRD/QRD_Headset_cal.acdb:etc/acdbdata/MTP/MTP_Headset_cal.acdb|dd88835c2bd29f7911ad2b1f97357cc187d070cd
+etc/acdbdata/QRD/QRD_Speaker_cal.acdb:etc/acdbdata/MTP/MTP_Speaker_cal.acdb|df0a945e04f6f25c31c04c5812c258536334647d
 etc/audio_platform_info.xml|834c7f6f7796069d52e6f26c2d2f80cd8ab7b2c2
 
 # Camera (8.1.0)
